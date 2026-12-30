@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-label="Vidra — Creator Studio and Virality Intelligence Platform built with Next.js 16, FastAPI, Supabase, and Google Gemini">
+  <style>text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; }
+  .wide { font-family: 'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .cond { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .mono { font-family: ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .up { animation: reveal .65s cubic-bezier(.22,1,.36,1) both; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .28; } }
+  .blink { animation: pulse 1.2s steps(1) infinite; }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .spin-slow { animation: spin 26s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs><pattern id="hzVidra" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="9" height="18" fill="#000000"/><rect x="9" width="9" height="18" fill="#B8F400"/></pattern></defs>
+
+  <!-- Hard Offset Shadow -->
+  <rect x="8" y="8" width="1188" height="278" fill="#B8F400"/>
+  <!-- Outer Paper Base -->
+  <rect x="2" y="2" width="1188" height="278" fill="#F4F4F4" stroke="#000000" stroke-width="2.8"/>
+
+  <!-- Left 30% Index Column (#F4F4F4 Paper) -->
+  <g class="up">
+    <g transform="translate(28,24)" fill="#000000"><rect x="0" y="0" width="5" height="5"/><rect x="10" y="0" width="5" height="5"/><rect x="5" y="5" width="5" height="5"/><rect x="0" y="10" width="5" height="5"/><rect x="10" y="10" width="5" height="5"/></g>
+    <text class="mono" x="54" y="36" font-size="11.5" font-weight="800" letter-spacing="1.8" fill="#0020EC">PRODUCTION COLLAB</text>
+    <text class="wide" x="28" y="108" font-size="56" fill="#0020EC">01</text>
+    <text class="wide" x="28" y="150" font-size="28" letter-spacing=".4" fill="#000000">VIDRA STUDIO</text>
+    <text class="mono" x="28" y="176" font-size="12" font-weight="700" fill="#525252">NEXT.JS 16 · FASTAPI · GEMINI</text>
+    <text class="mono" x="28" y="196" font-size="12" font-weight="700" fill="#525252">SUPABASE · YOUTUBE OAUTH2</text>
+
+    <!-- Bottom Badge -->
+    <rect x="28" y="224" width="268" height="34" fill="#000000"/>
+    <text class="mono" x="162" y="246" text-anchor="middle" font-size="11.5" font-weight="800" letter-spacing="1.2" fill="#B8F400">THIS PROFILE&apos;S DESIGN DNA ↗</text>
+  </g>
+
+  <!-- Right 70% Showcase Panel (#0020EC Electric Cobalt with signature 45° Top-Left Chamfer!) -->
+  <polygon points="390,2 1190,2 1190,280 348,280 348,44" fill="#0020EC"/>
+  <line x1="348" y1="44" x2="390" y2="2" stroke="#000000" stroke-width="2.5"/>
+
+  <g class="up" style="animation-delay:.1s">
+    <text class="mono" x="404" y="42" font-size="12" font-weight="800" letter-spacing="2" fill="#B8F400">CREATOR STUDIO &amp; VIRALITY INTELLIGENCE PLATFORM</text>
+    <text x="404" y="78" font-size="18.5" font-weight="600" fill="#FFFFFF">Full-stack YouTube creator AI workspace for virality concept scoring,</text>
+    <text x="404" y="104" font-size="18.5" font-weight="600" fill="#FFFFFF">creator-voice scripting, competitor 3x+ outlier detection &amp; retention sync.</text>
+    <text x="404" y="130" font-size="16" fill="#DCE2FF">Engineered persistent channel AI memory (~600 tokens) + hash-based 24h cache for $0 repeat calls.</text>
+
+    <!-- 3-Column Inline KPI Strip -->
+    <line x1="404" y1="154" x2="1156" y2="154" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="1.5"/>
+
+    <text class="wide" x="404" y="202" font-size="34" fill="#B8F400">~600</text>
+    <text class="mono" x="404" y="224" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FFFFFF">TOKEN AI MEMORY</text>
+
+    <text class="wide" x="616" y="202" font-size="34" fill="#FFFFFF">$0</text>
+    <text class="mono" x="616" y="224" font-size="11" font-weight="700" letter-spacing="1.2" fill="#B8F400">24H HASHED CACHE</text>
+
+    <text class="wide" x="814" y="202" font-size="34" fill="#FFFFFF">11</text>
+    <text class="mono" x="814" y="224" font-size="11" font-weight="700" letter-spacing="1.2" fill="#B8F400">REALTIME PG TABLES</text>
+
+    <!-- Right Architectural Accent Block -->
+    <rect x="1008" y="170" width="148" height="60" fill="#000000" stroke="#B8F400" stroke-width="1.8"/>
+    <text class="mono" x="1082" y="196" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1" fill="#B8F400">NEO-BRUTALIST</text>
+    <text class="mono" x="1082" y="216" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">SWISS KINETIC</text>
+  </g>
+
+  <!-- Bottom Industrial Hazard Bar inside right panel -->
+  <rect x="348" y="264" width="842" height="16" fill="url(#hzVidra)"/>
+  <rect x="2" y="2" width="1188" height="278" fill="none" stroke="#000000" stroke-width="2.8"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="424" viewBox="0 0 600 424" role="img" aria-label="HIVERESEARCH: 5-agent async LangGraph pipeline decomposing complex questions into parallel web research tasks with iterative Critic self-evaluation &amp; FastAPI backend.">
+  <style>text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; }
+  .wide { font-family: 'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .cond { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .mono { font-family: ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .up { animation: reveal .65s cubic-bezier(.22,1,.36,1) both; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .28; } }
+  .blink { animation: pulse 1.2s steps(1) infinite; }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .spin-slow { animation: spin 26s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs><clipPath id="pc1"><polygon points="28,2 590,2 590,414 2,414 2,28"/></clipPath></defs>
+
+  <polygon points="35,9 597,9 597,421 9,421 9,35" fill="#B8F400"/>
+  <g clip-path="url(#pc1)">
+    <rect x="2" y="2" width="588" height="412" fill="#0020EC"/>
+    <polygon points="440,2 590,2 590,210 380,2" fill="#0019BA" opacity=".45"/><line x1="2" y1="352" x2="590" y2="352" stroke="#000000" stroke-width="2"/>
+
+    <!-- Top Header Row -->
+    <g class="up" style="animation-delay:0.06s">
+      <rect x="34" y="26" width="48" height="48" fill="#B8F400" stroke="#000000" stroke-width="1.5"/>
+      <text class="wide" x="58" y="58" text-anchor="middle" font-size="22" fill="#000000">02</text>
+
+      <text class="mono" x="96" y="44" font-size="11.5" font-weight="800" letter-spacing="1.8" fill="#B8F400">AUTONOMOUS RESEARCH ENGINE</text>
+      <text class="wide" x="96" y="76" font-size="28" letter-spacing="-.3" fill="#FFFFFF">HIVERESEARCH</text>
+
+      <!-- Architectural Geometric Glyph Badge -->
+      <g transform="translate(506, 26)">
+        <rect x="0" y="0" width="54" height="54" fill="#000000" stroke="#B8F400" stroke-width="1.8"/>
+        <g transform="translate(1, 1)"><g stroke="#FFFFFF" stroke-width="2.2" fill="none"><polygon points="26,6 44,16 44,36 26,46 8,36 8,16"/><polygon points="26,15 36,21 36,31 26,37 16,31 16,21" fill="#B8F400"/><line x1="26" y1="6" x2="26" y2="15"/><line x1="44" y1="36" x2="36" y2="31"/><line x1="8" y1="36" x2="16" y2="31"/></g></g>
+      </g>
+
+      <!-- KPI Strip -->
+      <rect x="28" y="132" width="532" height="36" fill="#000000" stroke="#B8F400" stroke-width="1.6"/>
+      <rect x="28" y="132" width="7" height="36" fill="#B8F400"/>
+      <text class="mono" x="48" y="155" font-size="12.5" font-weight="800" letter-spacing="1.3" fill="#B8F400">PLANNER → CRITIC LOOP  //  PG CHECKPOINT</text>
+
+      <!-- Engineering Description -->
+      <text x="28" y="212" font-size="17.5" font-weight="500" fill="#E5E9FF">5-agent async LangGraph pipeline decomposing complex</text><text x="28" y="238" font-size="17.5" font-weight="500" fill="#E5E9FF">questions into parallel web research tasks with</text><text x="28" y="264" font-size="17.5" font-weight="500" fill="#E5E9FF">iterative Critic self-evaluation &amp; FastAPI backend.</text>
+
+      <!-- Tech Stack 0px Chips -->
+      <rect x="28" y="302" width="103" height="30" fill="#0019BA" stroke="#FFFFFF" stroke-width="1.5"/><text class="mono" x="79.5" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">LangGraph</text><rect x="140" y="302" width="72" height="30" fill="#0019BA" stroke="#FFFFFF" stroke-width="1.5"/><text class="mono" x="176.0" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Groq</text><rect x="221" y="302" width="76" height="30" fill="#0019BA" stroke="#FFFFFF" stroke-width="1.5"/><text class="mono" x="259.0" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Tavily</text><rect x="306" y="302" width="85" height="30" fill="#0019BA" stroke="#FFFFFF" stroke-width="1.5"/><text class="mono" x="348.5" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">FastAPI</text><rect x="400" y="302" width="112" height="30" fill="#0019BA" stroke="#FFFFFF" stroke-width="1.5"/><text class="mono" x="456.0" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">PostgreSQL</text>
+    </g>
+
+    <!-- Bottom Metadata Footer Bar (Vidra Signature) -->
+    <rect x="2" y="352" width="588" height="62" fill="#000000"/>
+    <circle class="pulse" cx="34" cy="383" r="5" fill="#B8F400"/>
+    <text class="mono" x="49" y="388" font-size="12.5" font-weight="800" letter-spacing="1.4" fill="#FFFFFF">LIVE ON STREAMLIT</text>
+    <text class="mono" x="562" y="389" text-anchor="end" font-size="14" font-weight="900" letter-spacing="1.2" fill="#B8F400">VIEW LIVE DEMO ↗</text>
+  </g>
+  <polygon points="28,2 590,2 590,414 2,414 2,28" fill="none" stroke="#000000" stroke-width="2.5"/>
+</svg>

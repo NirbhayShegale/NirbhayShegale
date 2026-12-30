@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="424" viewBox="0 0 600 424" role="img" aria-label="ALPHALENS: Concurrent 5-agent LangGraph research desk via asyncio.gather with strict per-agent error isolation, Pydantic-validated memos &amp; token cost observability.">
+  <style>text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; }
+  .wide { font-family: 'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .cond { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .mono { font-family: ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .up { animation: reveal .65s cubic-bezier(.22,1,.36,1) both; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .28; } }
+  .blink { animation: pulse 1.2s steps(1) infinite; }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .spin-slow { animation: spin 26s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs><clipPath id="pc0"><rect x="2" y="2" width="588" height="412"/></clipPath></defs>
+
+  <rect x="9" y="9" width="588" height="412" fill="#0020EC"/>
+  <g clip-path="url(#pc0)">
+    <rect x="2" y="2" width="588" height="412" fill="#000000"/>
+    <polygon points="440,2 590,2 590,210 380,2" fill="#0020EC" opacity=".45"/><line x1="2" y1="352" x2="590" y2="352" stroke="#262626" stroke-width="2"/>
+
+    <!-- Top Header Row -->
+    <g class="up" style="animation-delay:0.00s">
+      <rect x="28" y="26" width="48" height="48" fill="#0020EC" stroke="#000000" stroke-width="1.5"/>
+      <text class="wide" x="52" y="58" text-anchor="middle" font-size="22" fill="#FFFFFF">01</text>
+
+      <text class="mono" x="90" y="44" font-size="11.5" font-weight="800" letter-spacing="1.8" fill="#B8F400">MULTI-AGENT EQUITY RESEARCH</text>
+      <text class="wide" x="90" y="76" font-size="28" letter-spacing="-.3" fill="#FFFFFF">ALPHALENS</text>
+
+      <!-- Architectural Geometric Glyph Badge -->
+      <g transform="translate(506, 26)">
+        <rect x="0" y="0" width="54" height="54" fill="#0D0D0D" stroke="#0A2BFF" stroke-width="1.8"/>
+        <g transform="translate(1, 1)"><g stroke="#FFFFFF" stroke-width="2.2" fill="none"><line x1="26" y1="12" x2="10" y2="28"/><line x1="26" y1="12" x2="26" y2="28"/><line x1="26" y1="12" x2="42" y2="28"/><line x1="10" y1="28" x2="26" y2="44"/><line x1="26" y1="28" x2="26" y2="44"/><line x1="42" y1="28" x2="26" y2="44"/><rect x="21" y="6" width="10" height="10" fill="#B8F400" stroke="#FFFFFF"/><rect x="5" y="23" width="10" height="10" fill="#FFFFFF"/><rect x="21" y="23" width="10" height="10" fill="#FFFFFF"/><rect x="37" y="23" width="10" height="10" fill="#FFFFFF"/><rect x="21" y="39" width="10" height="10" fill="#B8F400" stroke="#FFFFFF"/></g></g>
+      </g>
+
+      <!-- KPI Strip -->
+      <rect x="28" y="132" width="532" height="36" fill="#0D0D0D" stroke="#0A2BFF" stroke-width="1.6"/>
+      <rect x="28" y="132" width="7" height="36" fill="#B8F400"/>
+      <text class="mono" x="48" y="155" font-size="12.5" font-weight="800" letter-spacing="1.3" fill="#B8F400">5 PARALLEL AGENTS  //  LANGSMITH TRACED</text>
+
+      <!-- Engineering Description -->
+      <text x="28" y="212" font-size="17.5" font-weight="500" fill="#B3B3B3">Concurrent 5-agent LangGraph research desk via</text><text x="28" y="238" font-size="17.5" font-weight="500" fill="#B3B3B3">asyncio.gather with strict per-agent error isolation,</text><text x="28" y="264" font-size="17.5" font-weight="500" fill="#B3B3B3">Pydantic-validated memos &amp; token cost observability.</text>
+
+      <!-- Tech Stack 0px Chips -->
+      <rect x="28" y="302" width="103" height="30" fill="#0D0D0D" stroke="#262626" stroke-width="1.5"/><text class="mono" x="79.5" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">LangGraph</text><rect x="140" y="302" width="103" height="30" fill="#0D0D0D" stroke="#262626" stroke-width="1.5"/><text class="mono" x="191.5" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">LangSmith</text><rect x="252" y="302" width="85" height="30" fill="#0D0D0D" stroke="#262626" stroke-width="1.5"/><text class="mono" x="294.5" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">FastAPI</text><rect x="346" y="302" width="94" height="30" fill="#0D0D0D" stroke="#262626" stroke-width="1.5"/><text class="mono" x="393.0" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Pydantic</text><rect x="449" y="302" width="76" height="30" fill="#0D0D0D" stroke="#262626" stroke-width="1.5"/><text class="mono" x="487.0" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Docker</text>
+    </g>
+
+    <!-- Bottom Metadata Footer Bar (Vidra Signature) -->
+    <rect x="2" y="352" width="588" height="62" fill="#B8F400"/>
+    <circle class="pulse" cx="34" cy="383" r="5" fill="#000000"/>
+    <text class="mono" x="49" y="388" font-size="12.5" font-weight="800" letter-spacing="1.4" fill="#000000">END-TO-END SYSTEM</text>
+    <text class="mono" x="562" y="389" text-anchor="end" font-size="14" font-weight="900" letter-spacing="1.2" fill="#000000">VIEW REPO ↗</text>
+  </g>
+  <rect x="2" y="2" width="588" height="412" fill="none" stroke="#262626" stroke-width="2.5"/>
+</svg>

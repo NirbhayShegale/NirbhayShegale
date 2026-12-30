@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="Nirbhay Shegale — AI and ML Engineer: Multi-Agent Systems, Production RAG, FastAPI and LLMOps">
+  <style>text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; }
+  .wide { font-family: 'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .cond { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .mono { font-family: ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .up { animation: reveal .65s cubic-bezier(.22,1,.36,1) both; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .28; } }
+  .blink { animation: pulse 1.2s steps(1) infinite; }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .spin-slow { animation: spin 26s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } } 
+      @keyframes role {
+        0%, 2% { opacity: 0; transform: translateY(10px); }
+        6%, 30% { opacity: 1; transform: translateY(0); }
+        34%, 100% { opacity: 0; transform: translateY(-10px); }
+      }
+      .role { opacity: 0; animation: role 9s cubic-bezier(.22,1,.36,1) infinite both; }
+      @keyframes pkt1 { 0% { opacity: 0; transform: translate(0, 0); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(-102px, 68px); } }
+      @keyframes pkt2 { 0% { opacity: 0; transform: translate(0, 0); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(0px, 68px); } }
+      @keyframes pkt3 { 0% { opacity: 0; transform: translate(0, 0); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(102px, 68px); } }
+      @keyframes pkt4 { 0% { opacity: 0; transform: translate(0, 0); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(0px, 68px); } }
+      .p1 { animation: pkt1 2.4s linear infinite; }
+      .p2 { animation: pkt2 2.4s linear .45s infinite; }
+      .p3 { animation: pkt3 2.4s linear .9s infinite; }
+      .p4 { animation: pkt4 2.4s linear 1.35s infinite; }
+    </style>
+  <defs>
+    <pattern id="hzHero" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="9" height="18" fill="#000000"/><rect x="9" width="9" height="18" fill="#B8F400"/></pattern>
+    <clipPath id="heroClip"><rect x="2" y="2" width="1186" height="526"/></clipPath>
+  </defs>
+
+  <!-- Hard Neo-Brutalist Electric Cobalt Offset Shadow -->
+  <rect x="10" y="10" width="1188" height="528" fill="#0020EC"/>
+  <!-- Primary Paper Canvas -->
+  <rect x="2" y="2" width="1186" height="526" fill="#F4F4F4" stroke="#000000" stroke-width="3"/>
+
+  <g clip-path="url(#heroClip)">
+    <line x1="40" y1="54" x2="40" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="88" y1="54" x2="88" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="136" y1="54" x2="136" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="184" y1="54" x2="184" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="232" y1="54" x2="232" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="280" y1="54" x2="280" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="328" y1="54" x2="328" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="376" y1="54" x2="376" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="424" y1="54" x2="424" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="472" y1="54" x2="472" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="520" y1="54" x2="520" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="568" y1="54" x2="568" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="616" y1="54" x2="616" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="664" y1="54" x2="664" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="712" y1="54" x2="712" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="760" y1="54" x2="760" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="808" y1="54" x2="808" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="856" y1="54" x2="856" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="904" y1="54" x2="904" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="952" y1="54" x2="952" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="1000" y1="54" x2="1000" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="1048" y1="54" x2="1048" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="1096" y1="54" x2="1096" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="1144" y1="54" x2="1144" y2="528" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="2" y1="96" x2="1190" y2="96" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="2" y1="144" x2="1190" y2="144" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="2" y1="192" x2="1190" y2="192" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="2" y1="240" x2="1190" y2="240" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="2" y1="288" x2="1190" y2="288" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="2" y1="336" x2="1190" y2="336" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="2" y1="384" x2="1190" y2="384" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="2" y1="432" x2="1190" y2="432" stroke="#000000" stroke-opacity=".035" stroke-width="1"/><line x1="2" y1="480" x2="1190" y2="480" stroke="#000000" stroke-opacity=".035" stroke-width="1"/>
+
+    <!-- TOP NAV MASTHEAD BAR (Vidra Pitch Black #000000) -->
+    <rect x="2" y="2" width="1186" height="52" fill="#000000"/>
+    <rect x="2" y="54" width="1186" height="2" fill="#000000"/>
+    <rect x="24" y="16" width="8" height="24" fill="#B8F400"/>
+    <text class="wide" x="42" y="34" font-size="18" letter-spacing="1.5" fill="#FFFFFF">NIRBHAY <tspan fill="#B8F400">/</tspan> SHEGALE</text>
+    <text class="mono" x="550" y="33" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#B3B3B3">B.E. AI &amp; ML &apos;27  ·  MUMBAI, INDIA</text>
+    <!-- Right Volt CTA Pill -->
+    <rect x="946" y="12" width="222" height="32" fill="#B8F400"/>
+    <circle class="pulse" cx="964" cy="28" r="4.5" fill="#000000"/>
+    <text class="mono" x="978" y="33" font-size="12" font-weight="800" letter-spacing="1.2" fill="#000000">OPEN TO AI/ML ROLES ↗</text>
+
+    <!-- MIDGROUND SIGNATURE VIDRA GRAPHICS (Cobalt Lightning Shard + Acid Brush X) -->
+    <g transform="translate(612, 54)">
+      <polygon points="168,0 326,0 218,224 316,224 114,474 4,474 142,270 40,270" fill="#0020EC"/>
+      <!-- Distressed print speckles -->
+      <rect x="196" y="32" width="7" height="7" fill="#F4F4F4" opacity=".25"/>
+      <rect x="248" y="92" width="5" height="5" fill="#F4F4F4" opacity=".3"/>
+      <rect x="172" y="192" width="9" height="4" fill="#F4F4F4" opacity=".24"/>
+      <rect x="236" y="258" width="6" height="6" fill="#F4F4F4" opacity=".28"/>
+      <rect x="114" y="366" width="8" height="5" fill="#F4F4F4" opacity=".24"/>
+      <rect x="52" y="428" width="6" height="6" fill="#F4F4F4" opacity=".28"/>
+    </g>
+
+    <!-- Acid Volt Dry-Brush X intersecting behind agent card -->
+    <g transform="translate(888, 250)">
+      <path d="M18 28 L44 10 L186 164 L160 188 L12 38 Z" fill="#B8F400"/>
+      <path d="M164 14 L190 36 L40 188 L14 166 Z" fill="#B8F400"/>
+      <polygon points="30,20 40,14 54,28 44,36" fill="#F4F4F4" opacity=".35"/>
+      <polygon points="154,154 176,174 166,182 146,162" fill="#F4F4F4" opacity=".3"/>
+    </g>
+
+    <!-- LEFT TYPOGRAPHIC MONOLITH -->
+    <g class="up">
+      <g transform="translate(38,76)" fill="#000000"><rect x="0" y="0" width="6" height="6"/><rect x="12" y="0" width="6" height="6"/><rect x="6" y="6" width="6" height="6"/><rect x="0" y="12" width="6" height="6"/><rect x="12" y="12" width="6" height="6"/></g>
+      <text class="mono" x="68" y="91" font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#525252">// AI ENGINEER · MULTI-AGENT &amp; RAG SYSTEMS</text>
+
+      <!-- 4-Line Monumental Stacked Display (Vidra Law) -->
+      <text class="wide" x="36" y="164" font-size="60" letter-spacing="-2.5" fill="#000000">I ARCHITECT.</text>
+      <text class="wide" x="36" y="220" font-size="60" letter-spacing="-2.5" fill="#000000">I ORCHESTRATE.</text>
+      <text class="wide" x="36" y="276" font-size="60" letter-spacing="-2.5" fill="#0020EC">I SHIP AI</text>
+      <text class="wide" x="36" y="332" font-size="60" letter-spacing="-2.5" fill="#000000">SYSTEMS.</text>
+
+      <!-- Kinetic Role Ticker Bar (Void Surface + Volt Text + Hard Volt Shadow) -->
+      <rect x="42" y="362" width="528" height="44" fill="#B8F400"/>
+      <rect x="38" y="356" width="528" height="44" fill="#000000"/>
+      <text class="mono" x="54" y="384" font-size="14" font-weight="700" fill="#8A8A8A">&gt;_</text>
+      <g clip-path="url(#heroClip)">
+        <text class="mono role" style="animation-delay:0s" x="84" y="384" font-size="16" font-weight="800" letter-spacing="1.4" fill="#B8F400">MULTI-AGENT LANGGRAPH ARCHITECT<tspan class="blink"> █</tspan></text>
+        <text class="mono role" style="animation-delay:3s" x="84" y="384" font-size="16" font-weight="800" letter-spacing="1.4" fill="#B8F400">FAIL-CLOSED ENTERPRISE RAG<tspan class="blink"> █</tspan></text>
+        <text class="mono role" style="animation-delay:6s" x="84" y="384" font-size="16" font-weight="800" letter-spacing="1.4" fill="#B8F400">FASTAPI · DOCKER · LANGSMITH OPS<tspan class="blink"> █</tspan></text>
+      </g>
+
+      <!-- Swiss Lead Copy -->
+      <text x="38" y="438" font-size="16.5" font-weight="600" fill="#1A1A1A">I build production AI systems beyond notebooks — concurrent</text>
+      <text x="38" y="462" font-size="16.5" font-weight="600" fill="#1A1A1A">LangGraph agents, hybrid RBAC RAG &amp; observable FastAPI backends.</text>
+
+      <!-- Bottom-left quick spec pills -->
+      <rect x="38" y="482" width="142" height="26" fill="#000000"/>
+      <text class="mono" x="109" y="499" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.2" fill="#B8F400">LANGGRAPH + RAG</text>
+      <rect x="190" y="482" width="134" height="26" fill="#0020EC"/>
+      <text class="mono" x="257" y="499" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FFFFFF">FASTAPI + DOCKER</text>
+      <rect x="334" y="482" width="154" height="26" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/>
+      <text class="mono" x="411" y="499" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.2" fill="#000000">AWS CLOUD CERTIFIED</text>
+    </g>
+
+    <!-- FOREGROUND BRUTALIST AGENT TOPOLOGY CARD (Center-Right) -->
+    <g transform="translate(636, 112)">
+      <!-- Hard offset black shadow -->
+      <rect x="8" y="8" width="376" height="366" fill="#000000"/>
+      <!-- Main Void container -->
+      <rect x="0" y="0" width="376" height="366" fill="#0D0D0D" stroke="#000000" stroke-width="3"/>
+      <!-- Card Header -->
+      <rect x="0" y="0" width="376" height="38" fill="#000000"/>
+      <line x1="0" y1="38" x2="376" y2="38" stroke="#262626" stroke-width="1.5"/>
+      <rect x="14" y="13" width="10" height="10" fill="#B8F400"/>
+      <text class="mono" x="32" y="23" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">AGENT_GRAPH.PY</text>
+      <text class="mono" x="322" y="23" text-anchor="end" font-size="10.5" font-weight="700" letter-spacing="1" fill="#B8F400">● 5 NODES</text>
+
+      <!-- DAG Connector Edges (crisp 90-degree Swiss circuit lines) -->
+      <g fill="none" stroke="#262626" stroke-width="2">
+        <path d="M188 100 L188 128 L86 128 L86 164"/>
+        <path d="M188 100 L188 164"/>
+        <path d="M188 100 L188 128 L290 128 L290 164"/>
+        <path d="M86 218 L86 244 L188 244 L188 264"/>
+        <path d="M188 218 L188 264"/>
+        <path d="M290 218 L290 244 L188 244 L188 264"/>
+      </g>
+      <!-- Active highlight traces -->
+      <g fill="none" stroke="#B8F400" stroke-width="1.5" stroke-dasharray="4 6" opacity=".65">
+        <path d="M188 100 L188 128 L86 128 L86 164"/>
+        <path d="M188 100 L188 164"/>
+        <path d="M188 100 L188 128 L290 128 L290 164"/>
+      </g>
+
+      <!-- Animated Telemetry Signal Packets -->
+      <rect class="p1" x="184" y="96" width="8" height="8" fill="#B8F400"/>
+      <rect class="p2" x="184" y="96" width="8" height="8" fill="#0A2BFF"/>
+      <rect class="p3" x="184" y="96" width="8" height="8" fill="#B8F400"/>
+      <rect class="p4" x="184" y="210" width="8" height="8" fill="#B8F400"/>
+
+      <!-- Node 01: PLANNER (Electric Cobalt) -->
+      <rect x="96" y="56" width="184" height="44" fill="#0020EC" stroke="#FFFFFF" stroke-width="1.5"/>
+      <text class="mono" x="188" y="74" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.5" fill="#B8F400">01 // SUPERVISOR</text>
+      <text class="cond" x="188" y="92" text-anchor="middle" font-size="15" letter-spacing="1" fill="#FFFFFF">TASK PLANNER</text>
+
+      <!-- Async fan-out label -->
+      <rect x="128" y="118" width="120" height="20" fill="#000000" stroke="#B8F400" stroke-width="1.2"/>
+      <text class="mono" x="188" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="#B8F400">asyncio.gather()</text>
+
+      <!-- Parallel Worker Nodes 02, 03, 04 -->
+      <rect x="34" y="164" width="104" height="54" fill="#000000" stroke="#B8F400" stroke-width="1.6"/>
+      <text class="mono" x="86" y="184" text-anchor="middle" font-size="9.5" font-weight="700" fill="#B8F400">02</text>
+      <text class="cond" x="86" y="204" text-anchor="middle" font-size="13" fill="#FFFFFF">HYBRID RAG</text>
+
+      <rect x="144" y="164" width="88" height="54" fill="#000000" stroke="#0A2BFF" stroke-width="1.6"/>
+      <text class="mono" x="188" y="184" text-anchor="middle" font-size="9.5" font-weight="700" fill="#B3B3B3">03</text>
+      <text class="cond" x="188" y="204" text-anchor="middle" font-size="13" fill="#FFFFFF">ANALYST</text>
+
+      <rect x="238" y="164" width="104" height="54" fill="#000000" stroke="#B8F400" stroke-width="1.6"/>
+      <text class="mono" x="290" y="184" text-anchor="middle" font-size="9.5" font-weight="700" fill="#B8F400">04</text>
+      <text class="cond" x="290" y="204" text-anchor="middle" font-size="13" fill="#FFFFFF">CRITIC EVAL</text>
+
+      <!-- Node 05: SYNTHESIS OUTPUT (Acid Volt Solid) -->
+      <rect x="64" y="264" width="248" height="44" fill="#B8F400"/>
+      <text class="mono" x="188" y="281" text-anchor="middle" font-size="10" font-weight="800" letter-spacing="1.4" fill="#000000">05 // PYDANTIC VERIFIED</text>
+      <text class="cond" x="188" y="299" text-anchor="middle" font-size="15" letter-spacing=".8" fill="#000000">PRODUCTION OUTPUT ↗</text>
+
+      <!-- Bottom Telemetry Bar -->
+      <line x1="0" y1="322" x2="376" y2="322" stroke="#262626" stroke-width="1.5"/>
+      <text class="mono" x="16" y="341" font-size="10" font-weight="700" fill="#B3B3B3">TRACE: <tspan fill="#B8F400">LANGSMITH</tspan></text>
+      <text class="mono" x="188" y="341" text-anchor="middle" font-size="10" font-weight="700" fill="#B3B3B3">API: <tspan fill="#FFFFFF">FASTAPI</tspan></text>
+      <text class="mono" x="360" y="341" text-anchor="end" font-size="10" font-weight="700" fill="#B3B3B3">CTR: <tspan fill="#B8F400">DOCKER</tspan></text>
+
+      <!-- Industrial Hazard Stripe Footer -->
+      <rect x="0" y="352" width="376" height="14" fill="url(#hzHero)"/>
+    </g>
+
+    <!-- 16-POINT BLACK STARBURST SEAL BADGE (rotating gently!) -->
+    <g transform="translate(1018, 102)">
+      <g class="spin-slow"><polygon points="0.0,-41.0 6.6,-33.3 15.7,-37.9 18.9,-28.3 29.0,-29.0 28.3,-18.9 37.9,-15.7 33.3,-6.6 41.0,0.0 33.3,6.6 37.9,15.7 28.3,18.9 29.0,29.0 18.9,28.3 15.7,37.9 6.6,33.3 0.0,41.0 -6.6,33.3 -15.7,37.9 -18.9,28.3 -29.0,29.0 -28.3,18.9 -37.9,15.7 -33.3,6.6 -41.0,0.0 -33.3,-6.6 -37.9,-15.7 -28.3,-18.9 -29.0,-29.0 -18.9,-28.3 -15.7,-37.9 -6.6,-33.3" fill="#000000" stroke="#B8F400" stroke-width="1.5"/></g>
+      <text class="mono" x="0" y="-7" text-anchor="middle" font-size="9" font-weight="800" letter-spacing=".8" fill="#FFFFFF">AI / ML</text>
+      <text class="cond" x="0" y="8" text-anchor="middle" font-size="12.5" fill="#B8F400">ENG &apos;27</text>
+      <text class="mono" x="0" y="21" text-anchor="middle" font-size="11.5" font-weight="800" fill="#B8F400">↗</text>
+    </g>
+
+    <!-- FAR-RIGHT TECHNICAL METADATA RAIL (Verbatim Vidra Style.md) -->
+    <line x1="1064" y1="54" x2="1064" y2="528" stroke="#000000" stroke-opacity=".14" stroke-width="1.2"/>
+    <g transform="translate(1134,78) scale(0.889)" fill="none" stroke="#000000" stroke-width="1.8"><circle cx="18" cy="18" r="11"/><circle cx="18" cy="18" r="3"/><line x1="18" y1="1" x2="18" y2="9"/><line x1="18" y1="27" x2="18" y2="35"/><line x1="1" y1="18" x2="9" y2="18"/><line x1="27" y1="18" x2="35" y2="18"/></g>
+    <g text-anchor="end">
+      <text class="mono" x="1166" y="156" font-size="10.5" font-weight="800" letter-spacing="1.4" fill="#111111">AGENTIC</text>
+      <text class="mono" x="1166" y="172" font-size="10.5" font-weight="800" letter-spacing="1.4" fill="#0020EC">HYBRID RAG</text>
+      <text class="mono" x="1166" y="188" font-size="10.5" font-weight="800" letter-spacing="1.4" fill="#111111">LLMOps</text>
+    </g>
+    <g transform="translate(1082,224)" stroke="#000000" stroke-width="2.4"><line x1="9" y1="0" x2="0" y2="14"/><line x1="20" y1="0" x2="11" y2="14"/><line x1="31" y1="0" x2="22" y2="14"/><line x1="42" y1="0" x2="33" y2="14"/><line x1="53" y1="0" x2="44" y2="14"/><line x1="64" y1="0" x2="55" y2="14"/><line x1="75" y1="0" x2="66" y2="14"/></g>
+    <g transform="translate(1142,272)" fill="#000000"><rect x="0" y="0" width="5" height="5"/><rect x="13" y="0" width="5" height="5"/><rect x="0" y="13" width="5" height="5"/><rect x="13" y="13" width="5" height="5"/><rect x="0" y="26" width="5" height="5"/><rect x="13" y="26" width="5" height="5"/><rect x="0" y="39" width="5" height="5"/><rect x="13" y="39" width="5" height="5"/><rect x="0" y="52" width="5" height="5"/><rect x="13" y="52" width="5" height="5"/></g>
+    <rect x="1152" y="370" width="36" height="54" fill="#0020EC"/>
+    <rect x="1168" y="424" width="20" height="20" fill="#B8F400"/>
+    <g transform="translate(1134,474) scale(0.889)" fill="none" stroke="#000000" stroke-width="1.8"><circle cx="18" cy="18" r="14"/><ellipse cx="18" cy="18" rx="6.5" ry="14"/><line x1="4" y1="18" x2="32" y2="18"/><path d="M6.5 11.5C10 13 13.8 13.8 18 13.8C22.2 13.8 26 13 29.5 11.5"/><path d="M6.5 24.5C10 23 13.8 22.2 18 22.2C22.2 22.2 26 23 29.5 24.5"/></g>
+  </g>
+</svg>

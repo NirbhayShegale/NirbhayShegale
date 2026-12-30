@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="326" viewBox="0 0 1200 326" role="img" aria-label="AI Engineering Architecture: Agentic Systems, Hybrid and RBAC RAG, Production LLMOps, 16 plus Public Repositories">
+  <style>text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; }
+  .wide { font-family: 'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .cond { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .mono { font-family: ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .up { animation: reveal .65s cubic-bezier(.22,1,.36,1) both; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .28; } }
+  .blink { animation: pulse 1.2s steps(1) infinite; }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .spin-slow { animation: spin 26s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs>
+    <pattern id="hzMonolith" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="9" height="18" fill="#000000"/><rect x="9" width="9" height="18" fill="#B8F400"/></pattern>
+    <clipPath id="monoClip"><polygon points="908,32 1066,32 1126,2 1190,24 1190,312 908,312"/></clipPath>
+  </defs>
+
+  
+  <g class="up" style="animation-delay:0.00s">
+    <rect x="8" y="38" width="286" height="280" fill="#B8F400"/>
+    <rect x="2" y="32" width="286" height="280" fill="#0020EC" stroke="#000000" stroke-width="2.5"/>
+    <rect x="2" y="32" width="286" height="8" fill="#B8F400"/>
+    <text class="wide" x="26" y="82" font-size="34" fill="#B8F400">01</text>
+    <text class="wide" x="26" y="114" font-size="19" letter-spacing=".4" fill="#FFFFFF">AGENTIC SYSTEMS</text>
+    <text x="26" y="146" font-size="15.5" font-weight="500" fill="#DCE2FF">Concurrent LangGraph fan-out</text><text x="26" y="170" font-size="15.5" font-weight="500" fill="#DCE2FF">via asyncio.gather, strict</text><text x="26" y="194" font-size="15.5" font-weight="500" fill="#DCE2FF">per-agent error isolation,</text><text x="26" y="218" font-size="15.5" font-weight="500" fill="#DCE2FF">Critic self-eval feedback</text><text x="26" y="242" font-size="15.5" font-weight="500" fill="#DCE2FF">loops &amp; PG checkpointing.</text>
+    <line x1="26" y1="276" x2="264" y2="276" stroke="#B8F400" stroke-opacity=".45" stroke-width="1.5"/>
+    <text class="mono" x="26" y="298" font-size="10.5" font-weight="800" letter-spacing=".8" fill="#B8F400">LANGGRAPH · PYDANTIC · ASYNCIO</text>
+  </g>
+
+  <g class="up" style="animation-delay:0.08s">
+    <rect x="310" y="38" width="286" height="280" fill="#0020EC"/>
+    <rect x="304" y="32" width="286" height="280" fill="#ECECEC" stroke="#000000" stroke-width="2.5"/>
+    <rect x="304" y="32" width="286" height="8" fill="#0020EC"/>
+    <text class="wide" x="328" y="82" font-size="34" fill="#0020EC">02</text>
+    <text class="wide" x="328" y="114" font-size="19" letter-spacing=".4" fill="#111111">HYBRID &amp; RBAC RAG</text>
+    <text x="328" y="146" font-size="15.5" font-weight="500" fill="#1A1A1A">Dense vector (Qdrant/Chroma)</text><text x="328" y="170" font-size="15.5" font-weight="500" fill="#1A1A1A">+ sparse BM25 ensembles,</text><text x="328" y="194" font-size="15.5" font-weight="500" fill="#1A1A1A">Multi-Query expansion,</text><text x="328" y="218" font-size="15.5" font-weight="500" fill="#1A1A1A">Cohere rerank-v3.5 &amp; strict</text><text x="328" y="242" font-size="15.5" font-weight="500" fill="#1A1A1A">fail-closed ACL pre-filters.</text>
+    <line x1="328" y1="276" x2="566" y2="276" stroke="#0020EC" stroke-opacity=".45" stroke-width="1.5"/>
+    <text class="mono" x="328" y="298" font-size="10.5" font-weight="800" letter-spacing=".8" fill="#0020EC">QDRANT · BM25 · COHERE RERANK</text>
+  </g>
+
+  <g class="up" style="animation-delay:0.16s">
+    <rect x="612" y="38" width="286" height="280" fill="#B8F400"/>
+    <rect x="606" y="32" width="286" height="280" fill="#000000" stroke="#262626" stroke-width="2.5"/>
+    <rect x="606" y="32" width="286" height="8" fill="#B8F400"/>
+    <text class="wide" x="630" y="82" font-size="34" fill="#B8F400">03</text>
+    <text class="wide" x="630" y="114" font-size="19" letter-spacing=".4" fill="#FFFFFF">PRODUCTION LLMOps</text>
+    <text x="630" y="146" font-size="15.5" font-weight="500" fill="#B3B3B3">LangSmith per-agent token</text><text x="630" y="170" font-size="15.5" font-weight="500" fill="#B3B3B3">&amp; cost tracing, flat Pydantic</text><text x="630" y="194" font-size="15.5" font-weight="500" fill="#B3B3B3">wire schemas, Dockerized</text><text x="630" y="218" font-size="15.5" font-weight="500" fill="#B3B3B3">FastAPI services, 24h hash</text><text x="630" y="242" font-size="15.5" font-weight="500" fill="#B3B3B3">caches &amp; zero-downtime fallbacks.</text>
+    <line x1="630" y1="276" x2="868" y2="276" stroke="#B8F400" stroke-opacity=".45" stroke-width="1.5"/>
+    <text class="mono" x="630" y="298" font-size="10.5" font-weight="800" letter-spacing=".8" fill="#B8F400">LANGSMITH · FASTAPI · DOCKER</text>
+  </g>
+
+
+  <!-- RIGHT NOTCHED ACID VOLT MONOLITH STAT BLOCK (Vidra Signature) -->
+  <g class="up" style="animation-delay:.24s">
+    <polygon points="915,38 1073,38 1133,8 1197,30 1197,318 915,318" fill="#0020EC"/>
+    <g clip-path="url(#monoClip)">
+      <polygon points="908,32 1066,32 1126,2 1190,24 1190,312 908,312" fill="#B8F400"/>
+      <text class="mono" x="932" y="66" font-size="11" font-weight="900" letter-spacing="1.6" fill="#000000">SHIPPED CODEBASE</text>
+      <text class="wide" x="930" y="150" font-size="82" letter-spacing="-3" fill="#000000">16+</text>
+      <text class="wide" x="932" y="186" font-size="17" letter-spacing=".4" fill="#000000">PUBLIC AI &amp; ML</text>
+      <text class="wide" x="932" y="208" font-size="17" letter-spacing=".4" fill="#000000">REPOSITORIES</text>
+      <text class="mono" x="932" y="238" font-size="12" font-weight="700" fill="#111111">PRODUCTION SYSTEMS</text>
+      <text class="mono" x="932" y="256" font-size="12" font-weight="700" fill="#111111">BEYOND NOTEBOOKS</text>
+      <text class="mono" x="932" y="282" font-size="11.5" font-weight="900" fill="#0020EC">B.E. AI &amp; ML &apos;27 ↗</text>
+      <rect x="908" y="294" width="282" height="18" fill="url(#hzMonolith)"/>
+    </g>
+    <polygon points="908,32 1066,32 1126,2 1190,24 1190,312 908,312" fill="none" stroke="#000000" stroke-width="2.5"/>
+  </g>
+</svg>

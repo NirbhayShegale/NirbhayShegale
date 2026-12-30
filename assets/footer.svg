@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" role="img" aria-label="Contact Nirbhay Shegale: nirbhayshegale@gmail.com, linkedin.com/in/nirbhayshegale, nirbhayportfolio-gilt.vercel.app">
+  <style>text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; }
+  .wide { font-family: 'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .cond { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .mono { font-family: ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .up { animation: reveal .65s cubic-bezier(.22,1,.36,1) both; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .28; } }
+  .blink { animation: pulse 1.2s steps(1) infinite; }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .spin-slow { animation: spin 26s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs><pattern id="hzFoot" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="9" height="18" fill="#000000"/><rect x="9" width="9" height="18" fill="#B8F400"/></pattern></defs>
+
+  <!-- Hard Offset Brutal Shadow -->
+  <rect x="8" y="8" width="1188" height="282" fill="#B8F400"/>
+  <!-- Outer Paper Base -->
+  <rect x="2" y="2" width="1188" height="282" fill="#F4F4F4" stroke="#000000" stroke-width="2.8"/>
+
+  <!-- Left Electric Cobalt CTA Panel (45° Top-Left Chamfer) -->
+  <polygon points="36,2 508,2 508,226 2,226 2,36" fill="#0020EC"/>
+  <line x1="2" y1="36" x2="36" y2="2" stroke="#000000" stroke-width="2.5"/>
+  <g class="up">
+    <text class="wide" x="34" y="72" font-size="38" letter-spacing="-.8" fill="#FFFFFF">LET&apos;S BUILD</text>
+    <text class="wide" x="34" y="114" font-size="38" letter-spacing="-.8" fill="#FFFFFF">RELIABLE AI</text>
+    <text class="wide" x="34" y="156" font-size="38" letter-spacing="-.8" fill="#B8F400">TOGETHER.</text>
+    <rect x="34" y="176" width="388" height="32" fill="#000000"/>
+    <text class="mono" x="50" y="197" font-size="12" font-weight="800" letter-spacing="1.4" fill="#B8F400">AVAILABLE FOR AI/ML INTERNSHIPS &amp; ROLES →</text>
+  </g>
+
+  <!-- Middle Direct Channels List (#F4F4F4 Paper) -->
+  <rect x="538" y="28" width="88" height="26" fill="#000000"/><text class="mono" x="582" y="45" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#B8F400">EMAIL</text><text class="mono" x="642" y="46" font-size="14" font-weight="700" fill="#111111">nirbhayshegale@gmail.com</text><line x1="538" y1="66" x2="962" y2="66" stroke="#DCDCDC" stroke-width="1.5"/><rect x="538" y="78" width="88" height="26" fill="#000000"/><text class="mono" x="582" y="95" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#B8F400">LINKEDIN</text><text class="mono" x="642" y="96" font-size="14" font-weight="700" fill="#111111">linkedin.com/in/nirbhayshegale</text><line x1="538" y1="116" x2="962" y2="116" stroke="#DCDCDC" stroke-width="1.5"/><rect x="538" y="128" width="88" height="26" fill="#000000"/><text class="mono" x="582" y="145" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#B8F400">PORTFOLIO</text><text class="mono" x="642" y="146" font-size="14" font-weight="700" fill="#111111">nirbhayportfolio-gilt.vercel.app</text><line x1="538" y1="166" x2="962" y2="166" stroke="#DCDCDC" stroke-width="1.5"/><rect x="538" y="178" width="88" height="26" fill="#000000"/><text class="mono" x="582" y="195" text-anchor="middle" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#B8F400">LOCATION</text><text class="mono" x="642" y="196" font-size="14" font-weight="700" fill="#111111">Borivali, Mumbai · India</text>
+
+  <!-- Right Brutalist Architectural Tower Cutout Column (Vidra Signature) -->
+  <line x1="984" y1="2" x2="984" y2="226" stroke="#000000" stroke-width="2"/>
+  <g transform="translate(1152,16)" fill="#000000"><rect x="0" y="0" width="5" height="5"/><rect x="12" y="0" width="5" height="5"/><rect x="0" y="12" width="5" height="5"/><rect x="12" y="12" width="5" height="5"/><rect x="0" y="24" width="5" height="5"/><rect x="12" y="24" width="5" height="5"/><rect x="0" y="36" width="5" height="5"/><rect x="12" y="36" width="5" height="5"/></g>
+  <rect x="1166" y="102" width="24" height="44" fill="#0020EC"/>
+  <!-- Anchor Volt Blocks -->
+  <rect x="994" y="162" width="38" height="64" fill="#B8F400"/>
+  <!-- Stark B&W Brutalist Tower Silhouette -->
+  <polygon points="1020,226 1020,66 1090,26 1156,58 1156,226" fill="#111111"/>
+  <polygon points="1020,226 1020,66 1090,26 1090,226" fill="#D4D4D4"/>
+  <rect x="1032" y="72" width="52" height="12" fill="#000000"/><rect x="1036" y="75" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1056" y="75" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1098" y="76" width="46" height="8" fill="#2A2A2A"/><rect x="1032" y="94" width="52" height="12" fill="#262626"/><rect x="1036" y="97" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1056" y="97" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1098" y="98" width="46" height="8" fill="#2A2A2A"/><rect x="1032" y="116" width="52" height="12" fill="#000000"/><rect x="1036" y="119" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1056" y="119" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1098" y="120" width="46" height="8" fill="#2A2A2A"/><rect x="1032" y="138" width="52" height="12" fill="#262626"/><rect x="1036" y="141" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1056" y="141" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1098" y="142" width="46" height="8" fill="#2A2A2A"/><rect x="1032" y="160" width="52" height="12" fill="#000000"/><rect x="1036" y="163" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1056" y="163" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1098" y="164" width="46" height="8" fill="#2A2A2A"/><rect x="1032" y="182" width="52" height="12" fill="#262626"/><rect x="1036" y="185" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1056" y="185" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1098" y="186" width="46" height="8" fill="#2A2A2A"/><rect x="1032" y="204" width="52" height="12" fill="#000000"/><rect x="1036" y="207" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1056" y="207" width="14" height="6" fill="#ECECEC" opacity=".32"/><rect x="1098" y="208" width="46" height="8" fill="#2A2A2A"/>
+  <line x1="1090" y1="26" x2="1090" y2="226" stroke="#000000" stroke-width="2.5"/>
+  <line x1="1020" y1="66" x2="1020" y2="226" stroke="#000000" stroke-width="2.5"/>
+  <line x1="1090" y1="26" x2="1090" y2="8" stroke="#000000" stroke-width="2.5"/>
+  <rect x="1084" y="13" width="12" height="4" fill="#0020EC"/>
+  <rect x="1162" y="192" width="28" height="34" fill="#B8F400"/>
+
+  <!-- SLIM PITCH BLACK FOOTER BAR (Vidra Section 7) -->
+  <rect x="2" y="226" width="1188" height="58" fill="#000000"/>
+  <rect x="24" y="242" width="8" height="24" fill="#B8F400"/>
+  <text class="wide" x="42" y="261" font-size="17" letter-spacing="1.4" fill="#FFFFFF">NIRBHAY <tspan fill="#B8F400">/</tspan> SHEGALE</text>
+  <text class="mono" x="596" y="260" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#8A8A8A">AI &amp; ML ENGINEER  ·  NEO-BRUTALIST SWISS KINETIC</text>
+  <rect x="1044" y="226" width="146" height="58" fill="url(#hzFoot)"/>
+
+  <rect x="2" y="2" width="1188" height="282" fill="none" stroke="#000000" stroke-width="2.8"/>
+</svg>

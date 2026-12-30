@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="424" viewBox="0 0 600 424" role="img" aria-label="ENTERPRISE RBAC RAG: Multi-source RAG (Slack, Gmail, Jira, Confluence) with mandatory fail-closed RBAC pre-filtering across Qdrant dense vectors, BM25 sparse search &amp; isolated memory.">
+  <style>text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; }
+  .wide { font-family: 'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .cond { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+  .mono { font-family: ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .up { animation: reveal .65s cubic-bezier(.22,1,.36,1) both; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .28; } }
+  .blink { animation: pulse 1.2s steps(1) infinite; }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .spin-slow { animation: spin 26s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs><clipPath id="pc2"><rect x="2" y="2" width="588" height="412"/></clipPath></defs>
+
+  <rect x="9" y="9" width="588" height="412" fill="#0020EC"/>
+  <g clip-path="url(#pc2)">
+    <rect x="2" y="2" width="588" height="412" fill="#F4F4F4"/>
+    <polygon points="440,2 590,2 590,210 380,2" fill="#ECECEC" opacity=".45"/><line x1="2" y1="352" x2="590" y2="352" stroke="#000000" stroke-width="2"/>
+
+    <!-- Top Header Row -->
+    <g class="up" style="animation-delay:0.12s">
+      <rect x="28" y="26" width="48" height="48" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+      <text class="wide" x="52" y="58" text-anchor="middle" font-size="22" fill="#B8F400">03</text>
+
+      <text class="mono" x="90" y="44" font-size="11.5" font-weight="800" letter-spacing="1.8" fill="#0020EC">FAIL-CLOSED SECURITY RAG</text>
+      <text class="wide" x="90" y="76" font-size="24" letter-spacing="-.3" fill="#000000">ENTERPRISE RBAC RAG</text>
+
+      <!-- Architectural Geometric Glyph Badge -->
+      <g transform="translate(506, 26)">
+        <rect x="0" y="0" width="54" height="54" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/>
+        <g transform="translate(1, 1)"><g stroke="#000000" stroke-width="2.2" fill="none"><polygon points="26,5 44,12 44,28 26,47 8,28 8,12"/><rect x="19" y="22" width="14" height="12" fill="#0020EC"/><path d="M22 22 V17 A4 4 0 0 1 30 17 V22"/></g></g>
+      </g>
+
+      <!-- KPI Strip -->
+      <rect x="28" y="132" width="532" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+      <rect x="28" y="132" width="7" height="36" fill="#B8F400"/>
+      <text class="mono" x="48" y="155" font-size="12.5" font-weight="800" letter-spacing="1.3" fill="#0020EC">PRE-RETRIEVAL ACL  //  COHERE RERANK v3.5</text>
+
+      <!-- Engineering Description -->
+      <text x="28" y="212" font-size="17.5" font-weight="500" fill="#1A1A1A">Multi-source RAG (Slack, Gmail, Jira, Confluence) with</text><text x="28" y="238" font-size="17.5" font-weight="500" fill="#1A1A1A">mandatory fail-closed RBAC pre-filtering across Qdrant</text><text x="28" y="264" font-size="17.5" font-weight="500" fill="#1A1A1A">dense vectors, BM25 sparse search &amp; isolated memory.</text>
+
+      <!-- Tech Stack 0px Chips -->
+      <rect x="28" y="302" width="76" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text class="mono" x="66.0" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#111111">Qdrant</text><rect x="113" y="302" width="72" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text class="mono" x="149.0" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#111111">BM25</text><rect x="194" y="302" width="76" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text class="mono" x="232.0" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#111111">Cohere</text><rect x="279" y="302" width="103" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text class="mono" x="330.5" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#111111">LangGraph</text><rect x="391" y="302" width="85" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text class="mono" x="433.5" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#111111">FastAPI</text>
+    </g>
+
+    <!-- Bottom Metadata Footer Bar (Vidra Signature) -->
+    <rect x="2" y="352" width="588" height="62" fill="#000000"/>
+    <circle class="pulse" cx="34" cy="383" r="5" fill="#B8F400"/>
+    <text class="mono" x="49" y="388" font-size="12.5" font-weight="800" letter-spacing="1.4" fill="#FFFFFF">ZERO-LEAKAGE ACL</text>
+    <text class="mono" x="562" y="389" text-anchor="end" font-size="14" font-weight="900" letter-spacing="1.2" fill="#B8F400">VIEW REPO ↗</text>
+  </g>
+  <rect x="2" y="2" width="588" height="412" fill="none" stroke="#000000" stroke-width="2.5"/>
+</svg>
