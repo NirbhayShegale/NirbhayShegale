@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Nirbhay Shegale — AI & ML Engineer: Multi-Agent Systems, Production RAG, FastAPI and LLMOps"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://nirbhayportfolio-gilt.vercel.app/"><img src="assets/btn-portfolio.svg" width="194" height="48" alt="Portfolio"/></a>
 &nbsp;
@@ -12,7 +12,7 @@
 &nbsp;
 <a href="https://github.com/NirbhayShegale?tab=repositories"><img src="assets/btn-github.svg" width="194" height="48" alt="All Repositories"/></a>
 
-<br/><br/>
+<br/>
 
 <img src="assets/edu-strip.svg" width="100%" alt="B.E. in Artificial Intelligence & Machine Learning, Universal College of Engineering, Mumbai University (2023 – 2027)"/>
 
